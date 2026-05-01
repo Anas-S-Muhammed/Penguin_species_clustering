@@ -1,0 +1,6 @@
+{
+  "name": "Penguin AI Clustering",
+  "description": "Unsupervised machine learning interface for penguin species clustering based on anatomical measurements.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
