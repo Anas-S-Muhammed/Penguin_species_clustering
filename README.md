@@ -4,6 +4,7 @@ This project implements a full-stack machine learning pipeline for clustering pe
 
 ## 1. Research and Model Development
 
+
 ### Data Preprocessing
 The model is built on four primary anatomical features: `culmen_length_mm`, `culmen_depth_mm`, `flipper_length_mm`, and `body_mass_g`. The preprocessing steps include:
 - **Null Value Mitigation:** Records with missing anatomical measurements were identified and removed to prevent noise in the distance calculations.
